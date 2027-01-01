@@ -205,3 +205,20 @@ button.btn{cursor:pointer;font-family:"Eagle Lake",serif;font-size:13px;letter-s
 @media(max-width:860px){.perkgrid{grid-template-columns:1fr 1fr}}
 .prologue.hidden{display:none}
 .dd .menu a{font-family:"Felipa",cursive}
+/* TRME page */
+.company{display:grid;grid-template-columns:1fr 320px;gap:60px;max-width:1140px;margin:0 auto;padding:60px 32px 70px;position:relative}
+.company::before{content:"";position:absolute;inset:-4% -6%;z-index:-1;border-radius:50%;background:radial-gradient(ellipse at 50% 40%,#06101a88 0,#06101a44 55%,transparent 78%)}
+.trmemain h1{font-family:"Lavishly Yours",cursive;font-weight:400;font-size:clamp(40px,4.6vw,60px);line-height:1.05;margin:0 0 18px;color:#fff;text-shadow:0 2px 6px #000,0 0 28px #39c8ff66}
+.trmemain h2{font-family:"Lavishly Yours",cursive;font-weight:400;font-size:40px;margin:30px 0 6px;color:#fff;text-shadow:0 2px 6px #000,0 0 20px #39c8ff55;position:relative;padding-left:18px}
+.trmemain h2::before{content:"";position:absolute;left:0;top:14px;bottom:10px;width:2px;background:var(--ice);box-shadow:0 0 10px var(--ice)}
+.trmemain p{color:#e9f3fa;text-shadow:0 1px 4px #000}
+.trmemain a{color:var(--ice2)}
+.trmemain .sig{margin-top:26px}.trmemain .sig img{height:80px;display:block;filter:drop-shadow(0 0 8px #d4af4f66)}
+.trmemain .sig small{font-family:"Eagle Lake",serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#b9c8d4}
+.trmeside{padding-top:10px;text-align:center}
+.trmelogo{width:220px;filter:drop-shadow(0 0 20px #39c8ff55)}
+.slogan{font-family:"Lavishly Yours",cursive;font-size:34px;color:#fff;margin:10px 0 30px;text-shadow:0 2px 6px #000,0 0 16px #39c8ff55}
+.trmeside h3{font-family:"Eagle Lake",serif;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#9ff3ff;text-shadow:0 0 8px var(--ice),0 1px 2px #000;margin:26px 0 10px}
+.trmeside .roadlist{text-align:left;margin-left:14px}.trmeside .roadlist li{grid-template-columns:60px 1fr;font-size:17px}
+.trmeside p{color:#e9f3fa;text-shadow:0 1px 4px #000;margin:0 0 8px}.trmeside a{color:var(--ice2)}.trmeside .small{font-size:16px;color:#b9c8d4}
+@media(max-width:860px){.company{grid-template-columns:1fr}}
