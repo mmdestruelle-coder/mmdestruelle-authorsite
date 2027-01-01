@@ -9,7 +9,9 @@ document.querySelectorAll('.more[aria-controls]').forEach(btn=>{
   });
 });
 // Series dropdown: hover on desktop, tap on touch
-document.querySelectorAll('.dd>a').forEach(a=>{a.addEventListener('click',e=>{if(matchMedia('(hover:none)').matches){e.preventDefault();a.parentElement.classList.toggle('open');}});});
+document.querySelectorAll('.dd>a').forEach(a=>{a.addEventListener('click',e=>{e.preventDefault();const dd=a.parentElement;const open=dd.classList.toggle('open');a.setAttribute('aria-expanded',String(open));});});
+document.addEventListener('click',e=>{if(!e.target.closest('.dd'))document.querySelectorAll('.dd.open').forEach(d=>d.classList.remove('open'));});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.dd.open').forEach(d=>d.classList.remove('open'));});
 // Prologue preview: show only when asked
 const pro=document.querySelector('.prologue');
 if(pro){pro.classList.add('hidden');document.querySelectorAll('a[href^="#prologue"]').forEach(a=>a.addEventListener('click',()=>{pro.classList.remove('hidden');}));

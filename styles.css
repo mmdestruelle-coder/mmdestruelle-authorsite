@@ -104,7 +104,7 @@ footer a{color:#9fb3c4}
 .drop time{font-family:"Lavishly Yours",cursive;font-size:38px;color:#fff;text-shadow:0 0 16px #39c8ff88,0 2px 6px #000}
 .drop small{color:#b9c8d4;font-size:15px}
 /* nav dropdown */
-.dd{position:relative}.dd .menu{display:none;position:absolute;top:34px;left:-14px;min-width:300px;flex-direction:column;padding:8px 0;background:#06101af2;border:1px solid #39c8ff55;box-shadow:0 0 24px #39c8ff33}
+.dd{position:relative;padding-bottom:14px;margin-bottom:-14px}.dd .menu{display:none;position:absolute;top:100%;left:-14px;min-width:300px;flex-direction:column;padding:8px 0;background:#06101af2;border:1px solid #39c8ff55;box-shadow:0 0 24px #39c8ff33}
 .dd.open .menu,.dd:hover .menu{display:flex}
 .dd .menu a{padding:10px 18px;text-transform:none;letter-spacing:.3px;font-family:"Felipa",cursive;font-size:20px;border:0;border-left:2px solid transparent}
 .dd .menu a:hover,.dd .menu a.cur{border-left-color:var(--ice);background:#39c8ff14}
